@@ -1,5 +1,5 @@
-# 🎓 Student REST API
-23bcnb27
+ Student REST API
+23bcnb27 changing it for the nth time
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white)](https://python.org)
 [![Flask](https://img.shields.io/badge/Flask-3.1-green?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
