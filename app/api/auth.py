@@ -7,7 +7,7 @@ from app.models.user import User
 from app.repositories.json_repository import JsonRepository
 from app.services.auth_service import AuthService
 
-auth_bp = Blueprint("auth", _name_)
+auth_bp = Blueprint("auth", __name__)
 
 
 def _get_service() -> AuthService:
